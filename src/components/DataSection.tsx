@@ -185,12 +185,15 @@ export default function DataSection({ counts, onErase }: { counts?: { coffees: n
           </a>
           .
         </p>
-        <p className="flex gap-4">
+        <p className="flex flex-wrap gap-x-4 gap-y-2">
           <a className="underline underline-offset-4 hover:text-ink" href="https://onovaza.com/poveritelnost#kafeto">
             Поверителност
           </a>
           <a className="underline underline-offset-4 hover:text-ink" href="https://onovaza.com/usloviya#kafeto">
             Условия
+          </a>
+          <a className="underline underline-offset-4 hover:text-ink" href="https://onovaza.com/">
+            Още онова за… на onovaza.com
           </a>
         </p>
       </div>
