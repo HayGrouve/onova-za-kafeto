@@ -1,0 +1,5 @@
+# The start page is public; every other route needs the shared Akaunt sign-in.
+User-agent: *
+Allow: /
+Disallow: /settings
+Disallow: /coffee/

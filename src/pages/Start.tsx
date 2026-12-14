@@ -23,12 +23,15 @@ export default function Start() {
           </button>
         </div>
       </div>
-      <footer className="flex justify-center gap-4 py-4 text-sm text-muted">
+      <footer className="flex flex-wrap justify-center gap-x-4 gap-y-1 py-4 text-sm text-muted">
         <a href="https://onovaza.com/poveritelnost#kafeto" className="rounded-full px-2 py-1 underline-offset-4 hover:text-ink hover:underline">
           Поверителност
         </a>
         <a href="https://onovaza.com/usloviya#kafeto" className="rounded-full px-2 py-1 underline-offset-4 hover:text-ink hover:underline">
           Условия
+        </a>
+        <a href="https://onovaza.com/" className="rounded-full px-2 py-1 underline-offset-4 hover:text-ink hover:underline">
+          Още онова за… на onovaza.com
         </a>
       </footer>
     </div>
